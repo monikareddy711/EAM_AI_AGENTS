@@ -1,0 +1,51 @@
+applicationId,name,domain,capabilities,techStack,vendorEndOfLife,containsPII,hasDLP,cost,usage,migrationGroup
+APP-001,Citizen Portal,Service Delivery,"Case Management;Identity Verification","Java 11;Oracle 19c",2027-05-20,true,false,220000,high,XYZ Platform
+APP-002,Payments Gateway,Finance,"Payment Processing;Identity Verification","Node.js;PostgreSQL",2025-10-11,true,true,310000,medium,Citizen360
+APP-003,HR Portal,HR,"Employee Records;Payroll","React;MongoDB",2026-02-09,true,false,180000,high,LegacySuite
+APP-004,Logistics Manager,Logistics,"Inventory Tracking;Workflow Automation","Java 17;Oracle 12c",2028-04-17,false,true,290000,medium,CloudShift
+APP-005,Public Safety Insights,Public Safety,"Risk Analysis;Citizen Interaction",".NET 6;PostgreSQL",2024-12-01,true,false,330000,medium,XYZ Platform
+APP-006,Document Workflow,Service Delivery,"Document Processing;Workflow Automation","Node.js;MongoDB",2026-11-19,false,true,145000,high,CloudShift
+APP-007,Identity Hub,Finance,"Identity Verification","Java 17;PostgreSQL",2027-09-13,true,true,260000,high,Citizen360
+APP-008,Case Review System,Service Delivery,"Case Management","React;Oracle 19c",2025-06-05,true,false,235000,low,LegacySuite
+APP-009,Citizen Feedback,Public Safety,"Citizen Interaction","Angular;MongoDB",2027-01-14,false,true,90000,medium,CloudShift
+APP-010,Travel Approvals,HR,"Workflow Automation","Node.js;PostgreSQL",2026-08-20,false,true,130000,low,LegacySuite
+APP-011,Field Ops Tracker,Public Safety,"Risk Analysis","Java 11;Oracle 12c",2024-03-11,false,true,275000,high,XYZ Platform
+APP-012,Asset Ledger,Finance,"Payment Processing","Node.js;MongoDB",2027-07-09,true,false,150000,medium,Citizen360
+APP-013,Training Hub,HR,"Employee Records","React;PostgreSQL",2028-11-02,true,true,140000,low,CloudShift
+APP-014,Legacy Billing,Finance,"Payment Processing","Oracle 12c;Java 8",2024-04-21,true,false,420000,high,LegacySuite
+APP-015,Warehouse Sync,Logistics,"Inventory Tracking","Java 17;MongoDB",2027-12-31,false,true,165000,medium,CloudShift
+APP-016,Employee Benefits,HR,"Payroll",".NET 6;PostgreSQL",2025-03-15,true,true,240000,high,Citizen360
+APP-017,Citizen Sync,Service Delivery,"Citizen Interaction","Angular;Oracle 19c",2026-11-17,false,false,180000,low,XYZ Platform
+APP-018,Fraud Detector,Finance,"Risk Analysis","Python;PostgreSQL",2025-01-30,true,false,350000,high,CloudShift
+APP-019,Transport Hub,Logistics,"Workflow Automation","Java 11;MongoDB",2028-09-09,false,true,200000,medium,XYZ Platform
+APP-020,Case Auditor,Service Delivery,"Case Management","React;Oracle 12c",2024-07-12,true,false,260000,medium,LegacySuite
+APP-021,Roster Planner,HR,"Workflow Automation","Node.js;PostgreSQL",2026-05-01,false,true,100000,high,CloudShift
+APP-022,Budget Console,Finance,"Payment Processing","Java 17;Oracle 19c",2028-02-20,false,true,320000,medium,Citizen360
+APP-023,Disaster Alerts,Public Safety,"Citizen Interaction","Angular;MongoDB",2025-12-18,false,false,135000,high,XYZ Platform
+APP-024,Health Claims,Service Delivery,"Case Management;Document Processing","Java 11;Oracle 12c",2024-08-11,true,true,410000,high,LegacySuite
+APP-025,Fleet Manager,Logistics,"Inventory Tracking","Node.js;PostgreSQL",2027-04-02,false,true,210000,medium,CloudShift
+APP-026,Internal Chat,HR,"Employee Records","React;MongoDB",2028-10-12,true,true,120000,low,Citizen360
+APP-027,Tax Filing,Finance,"Document Processing","Java 17;Oracle 19c",2024-05-30,true,false,450000,high,LegacySuite
+APP-028,Permit Manager,Service Delivery,"Workflow Automation","Node.js;MongoDB",2027-01-01,false,true,98000,medium,XYZ Platform
+APP-029,Citizen Registry,Service Delivery,"Identity Verification","Oracle 19c;Java 17",2025-04-19,true,false,380000,high,Citizen360
+APP-030,Crisis Portal,Public Safety,"Risk Analysis","Python;PostgreSQL",2028-06-22,false,true,175000,low,CloudShift
+APP-031,Work Permit Tracker,HR,"Workflow Automation","React;MongoDB",2026-01-01,false,true,133000,medium,XYZ Platform
+APP-032,Revenue Hub,Finance,"Payment Processing","Node.js;Oracle 19c",2027-08-18,true,true,210000,medium,Citizen360
+APP-033,Report Desk,Service Delivery,"Document Processing","Java 11;PostgreSQL",2024-02-28,false,false,90000,low,LegacySuite
+APP-034,Danger Analytics,Public Safety,"Risk Analysis","Python;MongoDB",2026-06-16,false,true,190000,high,CloudShift
+APP-035,Application Intake,Service Delivery,"Case Management","Angular;PostgreSQL",2025-09-24,true,false,220000,medium,XYZ Platform
+APP-036,Payroll Sync,HR,"Payroll","Node.js;MongoDB",2028-03-10,true,true,175000,high,Citizen360
+APP-037,Traffic Monitor,Public Safety,"Risk Analysis","Java 11;Oracle 12c",2024-10-02,false,true,260000,medium,LegacySuite
+APP-038,Warehouse AI,Logistics,"Inventory Tracking","Python;MongoDB",2027-11-27,false,true,300000,high,CloudShift
+APP-039,Digital Forms,Service Delivery,"Document Processing","React;PostgreSQL",2026-04-14,false,false,105000,low,XYZ Platform
+APP-040,Identity Vault,Finance,"Identity Verification","Java 17;Oracle 19c",2028-12-30,true,true,340000,high,Citizen360
+APP-041,Citizen Helpdesk,Service Delivery,"Citizen Interaction","Angular;MongoDB",2025-07-26,true,false,145000,medium,LegacySuite
+APP-042,Logistics Console,Logistics,"Workflow Automation","Java 17;PostgreSQL",2027-02-07,false,true,280000,medium,CloudShift
+APP-043,Funding Manager,Finance,"Payment Processing","Node.js;Oracle 19c",2026-09-09,true,true,255000,medium,Citizen360
+APP-044,Internal Memos,HR,"Document Processing","React;MongoDB",2024-11-01,false,true,78000,low,XYZ Platform
+APP-045,Safety Dashboard,Public Safety,"Risk Analysis","Python;PostgreSQL",2028-01-19,false,true,165000,high,CloudShift
+APP-046,Payroll Archive,HR,"Employee Records","Node.js;Oracle 12c",2025-03-08,true,false,250000,medium,LegacySuite
+APP-047,Grant Process Hub,Service Delivery,"Workflow Automation","Java 17;PostgreSQL",2028-06-11,false,true,190000,high,CloudShift
+APP-048,Finance Analytics,Finance,"Risk Analysis","Python;MongoDB",2026-07-15,false,false,310000,high,Citizen360
+APP-049,Delivery Tracker,Logistics,"Inventory Tracking","Angular;Oracle 19c",2027-05-04,false,true,145000,medium,XYZ Platform
+APP-050,Citizen Data Proxy,Service Delivery,"Identity Verification","Java 11;Oracle 12c",2026-10-28,true,false,380000,high,CloudShift
